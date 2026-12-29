@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "min_format": [129, 0],
+    "max_format": [129, 255],
+    "description": [
+      "Adds a renewable smelting recipe for tinted glass"
+    ],
+    "meta": {
+      "authors": ["britishconnah"],
+      "modified": "2026-12-29",
+      "version": "26.4.1"
+    }
+  }
+}
